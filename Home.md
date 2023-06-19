@@ -18,5 +18,5 @@ kraken2
 ```
 Running kraken2 on a list of samples.
 ```
-for i in $(cat list);do kraken2
+for i in $(cat list);do kraken2 --db DB --threads 30 --output ${i}.output --report ${i}.report --memory-mapping --paired ${i}_R1.fastq.gz ${i}_R2.fastq.gz
 ```
