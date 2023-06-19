@@ -47,4 +47,5 @@ python3 extract_report.py -i combined_kreports.txt -o k_abundance.txt
 python3 extract_report.py -i combined_breports.txt -o b_abundance.txt
 ```
 
-5. **Convert abundance table into phyloseq object**:
+5. **Convert abundance table into phyloseq object**: 
+
