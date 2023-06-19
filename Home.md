@@ -5,7 +5,8 @@ KBKen is a step-by-step workflow for converting the Kraken/Bracken species abund
 
 ## Step-by-step workflow:
 
-1. Run Kraken2 on all the samples.```
+1. Run Kraken2 on all the samples.
+> > ```
 kraken2
     --db DB
     --threads 30 
